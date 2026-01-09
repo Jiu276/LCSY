@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog - Wenzhou Langcheng Commercial Management Co., Ltd.">
+    <title>Blog - Wenzhou Langcheng Commercial Management Co., Ltd.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html"><h1 data-i18n="nav.brand">Langcheng Business</h1></a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li><a href="index.html#about" class="nav-link" data-i18n="nav.about">About Us</a></li>
+                <li><a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+                <li><a href="blog.html" class="nav-link active" data-i18n="nav.blog">Blog</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="en" data-i18n="language.en">English</button>
+                <button class="lang-btn" data-lang="zh" data-i18n="language.zh">Chinese</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 博客头部 -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="blog-hero-content">
+                <span class="section-tag" data-i18n="blog.hero.tag">Our Blog</span>
+                <h1 class="blog-hero-title" data-i18n="blog.hero.title">Latest Insights & News</h1>
+                <p class="blog-hero-description" data-i18n="blog.hero.description">Stay updated with the latest trends in commercial management, advertising, and business consulting</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 博客内容 -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- 博客文章卡片 1 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=500&fit=crop" alt="Business Strategy" loading="lazy">
+                        <div class="blog-card-category" data-i18n="blog.category.business">Business</div>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-date" data-i18n="blog.date.format">December 15, 2024</span>
+                            <span class="blog-author" data-i18n="blog.author">By Admin</span>
+                        </div>
+                        <h2 class="blog-card-title" data-i18n="blog.article1.title">Effective Strategies for Commercial Complex Management</h2>
+                        <p class="blog-card-excerpt" data-i18n="blog.article1.excerpt">Discover proven strategies to enhance your commercial complex operations and improve tenant satisfaction while maximizing revenue potential.</p>
+                        <a href="article.html?id=1" class="blog-card-link" data-i18n="blog.readMore">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- 博客文章卡片 2 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop" alt="Google Ads" loading="lazy">
+                        <div class="blog-card-category" data-i18n="blog.category.advertising">Advertising</div>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-date" data-i18n="blog.date.format">December 10, 2024</span>
+                            <span class="blog-author" data-i18n="blog.author">By Admin</span>
+                        </div>
+                        <h2 class="blog-card-title" data-i18n="blog.article2.title">Maximizing ROI with Google Ads Optimization</h2>
+                        <p class="blog-card-excerpt" data-i18n="blog.article2.excerpt">Learn how to optimize your Google Ads campaigns to achieve better results and higher return on investment for your business.</p>
+                        <a href="article.html?id=2" class="blog-card-link" data-i18n="blog.readMore">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- 博客文章卡片 3 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&h=500&fit=crop" alt="Business Consulting" loading="lazy">
+                        <div class="blog-card-category" data-i18n="blog.category.consulting">Consulting</div>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-date" data-i18n="blog.date.format">December 5, 2024</span>
+                            <span class="blog-author" data-i18n="blog.author">By Admin</span>
+                        </div>
+                        <h2 class="blog-card-title" data-i18n="blog.article3.title">The Future of Business Management Consulting</h2>
+                        <p class="blog-card-excerpt" data-i18n="blog.article3.excerpt">Explore emerging trends and technologies that are shaping the future of business management and consulting services.</p>
+                        <a href="article.html?id=3" class="blog-card-link" data-i18n="blog.readMore">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- 博客文章卡片 4 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=500&fit=crop" alt="Digital Marketing" loading="lazy">
+                        <div class="blog-card-category" data-i18n="blog.category.marketing">Marketing</div>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-date" data-i18n="blog.date.format">November 28, 2024</span>
+                            <span class="blog-author" data-i18n="blog.author">By Admin</span>
+                        </div>
+                        <h2 class="blog-card-title" data-i18n="blog.article4.title">Digital Marketing Trends for 2025</h2>
+                        <p class="blog-card-excerpt" data-i18n="blog.article4.excerpt">Stay ahead of the curve with the latest digital marketing trends and strategies that will dominate 2025.</p>
+                        <a href="article.html?id=4" class="blog-card-link" data-i18n="blog.readMore">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- 博客文章卡片 5 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&h=500&fit=crop" alt="Corporate Image" loading="lazy">
+                        <div class="blog-card-category" data-i18n="blog.category.branding">Branding</div>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-date" data-i18n="blog.date.format">November 20, 2024</span>
+                            <span class="blog-author" data-i18n="blog.author">By Admin</span>
+                        </div>
+                        <h2 class="blog-card-title" data-i18n="blog.article5.title">Building a Strong Corporate Image in the Digital Age</h2>
+                        <p class="blog-card-excerpt" data-i18n="blog.article5.excerpt">Learn how to build and maintain a strong corporate image that resonates with your target audience in today's digital landscape.</p>
+                        <a href="article.html?id=5" class="blog-card-link" data-i18n="blog.readMore">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- 博客文章卡片 6 -->
+                <article class="blog-card">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=500&fit=crop" alt="Real Estate" loading="lazy">
+                        <div class="blog-card-category" data-i18n="blog.category.realestate">Real Estate</div>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-card-meta">
+                            <span class="blog-date" data-i18n="blog.date.format">November 15, 2024</span>
+                            <span class="blog-author" data-i18n="blog.author">By Admin</span>
+                        </div>
+                        <h2 class="blog-card-title" data-i18n="blog.article6.title">Real Estate Brokerage Best Practices</h2>
+                        <p class="blog-card-excerpt" data-i18n="blog.article6.excerpt">Essential tips and strategies for successful real estate brokerage operations and client relationship management.</p>
+                        <a href="article.html?id=6" class="blog-card-link" data-i18n="blog.readMore">Read More →</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- 分页 -->
+            <div class="blog-pagination">
+                <button class="pagination-btn" disabled data-i18n="blog.pagination.prev">Previous</button>
+                <div class="pagination-numbers">
+                    <span class="pagination-number active">1</span>
+                    <span class="pagination-number">2</span>
+                    <span class="pagination-number">3</span>
+                </div>
+                <button class="pagination-btn" data-i18n="blog.pagination.next">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-i18n="footer.company">Wenzhou Langcheng Commercial Management Co., Ltd.</h3>
+                    <p data-i18n="footer.tagline">Professional commercial management, advertising and consulting services provider</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.quickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="index.html#about" data-i18n="nav.about">About Us</a></li>
+                        <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                        <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer.services">Services</h4>
+                    <ul>
+                        <li data-i18n="footer.service1">Commercial Complex Management</li>
+                        <li data-i18n="footer.service2">Google Advertising</li>
+                        <li data-i18n="footer.service3">Business Management Consulting</li>
+                        <li data-i18n="footer.service4">Advertising Design & Production</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2024 Wenzhou Langcheng Commercial Management Co., Ltd. All rights reserved.</p>
+                <p><span data-i18n="footer.emailLabel">Contact Email:</span> <a href="mailto:buckynick79@gmail.com">buckynick79@gmail.com</a></p>
+                <div class="footer-divider"></div>
+                <div class="footer-legal-links">
+                    <a href="privacy-policy.html" data-i18n="footer.privacyPolicy">Privacy Policy</a>
+                    <span class="separator">|</span>
+                    <a href="terms-of-service.html" data-i18n="footer.termsOfService">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
